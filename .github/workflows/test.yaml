@@ -1,0 +1,41 @@
+name: Trigger Lab
+
+on:
+
+  push:
+    branches:
+      - dev
+
+    paths:
+      - 'src/**'
+      - 'pom.xml'
+
+  pull_request:
+    branches:
+      - dev
+
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Select environment
+        required: true
+        type: choice
+        options:
+          - dev
+          - staging
+          - production
+
+jobs:
+
+  info:
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Show Trigger Information
+        run: |
+          echo "Event = ${{ github.event_name }}"
+          echo "Actor = ${{ github.actor }}"
+          echo "Repository = ${{ github.repository }}"
+          echo "Ref = ${{ github.ref }}"
+          echo "SHA = ${{ github.sha }}"
