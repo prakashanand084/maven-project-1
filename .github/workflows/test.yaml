@@ -38,4 +38,4 @@ jobs:
           echo "Actor = ${{ github.actor }}"
           echo "Repository = ${{ github.repository }}"
           echo "Ref = ${{ github.ref }}"
-          echo "SHA = ${{ github.sha }}"
+          echo "SHA = ${{ github.sha }}" 
