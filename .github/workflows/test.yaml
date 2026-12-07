@@ -6,24 +6,24 @@ on:
     branches:
       - dev
 
-    paths:
-      - 'src/**'
-      - 'pom.xml'
+  #   paths:
+  #     - 'src/**'
+  #     - 'pom.xml'
 
-  pull_request:
-    branches:
-      - dev
+  # pull_request:
+  #   branches:
+  #     - dev
 
-  workflow_dispatch:
-    inputs:
-      environment:
-        description: Select environment
-        required: true
-        type: choice
-        options:
-          - dev
-          - staging
-          - production
+  # workflow_dispatch:
+  #   inputs:
+  #     environment:
+  #       description: Select environment
+  #       required: true
+  #       type: choice
+  #       options:
+  #         - dev
+  #         - staging
+  #         - production
 
 jobs:
 
